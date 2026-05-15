@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Main container for the form -->
+  <div class="container">
+    <h2>Student Registration Form</h2>
+
+    <!-- Registration form -->
+    <form id="registrationForm" novalidate>
+
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" placeholder="Enter your full name">
+        <small class="error"></small>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <small class="error"></small>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <small class="error"></small>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" placeholder="Confirm your password">
+        <small class="error"></small>
+      </div>
+
+      <!-- Phone Number -->
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+        <small class="error"></small>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <small class="error"></small>
+      </div>
+
+      <!-- Course Selection -->
+      <div class="form-group">
+        <label for="course">Course Selection:</label>
+        <select id="course">
+          <option value="">Select a course</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Data Science">Data Science</option>
+          <option value="Graphic Design">Graphic Design</option>
+          <option value="Cybersecurity">Cybersecurity</option>
+        </select>
+        <small class="error"></small>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="form-group">
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobbies" value="Reading"> Reading
+        <input type="checkbox" name="hobbies" value="Traveling"> Traveling
+        <input type="checkbox" name="hobbies" value="Sports"> Sports
+        <input type="checkbox" name="hobbies" value="Music"> Music
+        <small class="error"></small>
+      </div>
+
+      <!-- About Yourself -->
+      <div class="form-group">
+        <label for="message">About Yourself:</label>
+        <textarea id="message" placeholder="Write something about yourself"></textarea>
+        <small class="error"></small>
+      </div>
+
+      <!-- Submit button -->
+      <button type="submit">Register</button>
+
+    </form>
+
+    <!-- Section to display submitted data -->
+    <div id="submittedData">
+      <h3>Submitted Data</h3>
+      <div id="dataContainer"></div>
+    </div>
+  </div>
+
+  <!-- Link to JavaScript -->
+  <script src="./java.js"></script>
+</body>
+</html>
